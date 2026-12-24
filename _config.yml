@@ -1,0 +1,4 @@
+# GitHub Pages: keep the working notes off the live page.
+exclude:
+  - CLAUDE.md
+  - wip.md
